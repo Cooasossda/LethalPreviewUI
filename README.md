@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/572f94a5-0181-4083-a72c-80d1c09148dc
-
 <div align="center">
 
 <img src="media/cover.png" alt="Lethal — animated ASCII sign-in kit" width="760">
@@ -92,3 +88,4 @@ The demo uses fictional sign-in details — it's a **design kit**, not working s
 ## License / usage
 
 Personal and commercial use in your own projects is fine. **Reselling or redistributing the kit or its assets — including the Lite sample — is not permitted.** For the full edition, licensing or support, DM **`@p4epm`** on Discord.
+
