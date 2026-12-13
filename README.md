@@ -25,6 +25,8 @@ A raindrop crosses the eye, the panel slides in, and the wordmark splits into cy
 
 <div align="center">
 
+<video src="https://github.com/Cooasossda/LethalPreviewUI/raw/main/Demo.mp4" controls muted loop width="760"></video>
+
 ![Lethal animated demo](media/demo.gif)
 
 *8-second loop, shown here at reduced frame rate. [▶ Full-resolution video](Demo.mp4)*
