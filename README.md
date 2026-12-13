@@ -1,3 +1,11 @@
+
+
+https://github.com/user-attachments/assets/572f94a5-0181-4083-a72c-80d1c09148dc
+
+
+
+
+
 <div align="center">
 
 <img src="media/cover.png" alt="Lethal — animated ASCII sign-in kit" width="760">
@@ -23,7 +31,7 @@ A raindrop crosses the eye, the panel slides in, and the wordmark splits into cy
 
 ## Demo
 
-<!-- ⬇ DRAG Demo-inline.mp4 ONTO THE EMPTY LINE BELOW, then delete this comment and (optionally) the GIF line ⬇ -->
+
 
 
 ![Lethal animated demo](media/demo.gif)
