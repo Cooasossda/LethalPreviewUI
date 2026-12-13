@@ -23,7 +23,8 @@ A raindrop crosses the eye, the panel slides in, and the wordmark splits into cy
 
 ## Demo
 
-<div align="center">
+<!-- ⬇ DRAG Demo-inline.mp4 ONTO THE EMPTY LINE BELOW, then delete this comment and (optionally) the GIF line ⬇ -->
+
 
 ![Lethal animated demo](media/demo.gif)
 
